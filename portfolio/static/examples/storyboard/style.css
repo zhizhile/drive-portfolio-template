@@ -1,0 +1,16 @@
+:root { background: #f4e9d8; color: #392f37; --ink: #392f37; --border: #c9b8a7; }
+.heading .slate { color: #955130; font-size: 14px; font-weight: 700; margin: 0 0 10px; }
+.shots { padding: 0; margin: 0; list-style: none; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 15px; }
+.shot { display: block; position: relative; text-align: left; width: 100%; background: #fff9ee; border: 2px solid transparent; border-radius: 3px; padding: 10px 10px 16px; box-shadow: 0 3px 6px #48302221; overflow: hidden; }
+.shot[aria-pressed=true] { border-color: #9b482b; }
+.shot svg { width: 100%; display: block; border-radius: 2px; }
+.sequence { display: inline-grid; place-items: center; min-width: 37px; min-height: 25px; position: absolute; top: 18px; left: 18px; padding: 2px 7px; font: 700 16px/1.2 Consolas,monospace; color:#fff9ee; background: #40373a; border-radius: 2px; }
+.shot strong,.shot small { display: block; margin: 9px 3px 0; }
+.shot strong { font-size: 22px; }
+.shot small { font-size: 14px; margin-top: 4px; color: #715749; }
+.editbar { border-top: 2px solid #40373a; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 23px; padding: 18px 0; }
+.editbar span,.editbar strong { display: block; }
+.editbar span { font-size: 12px; color: #745b4e; font-weight: 650; margin-bottom: 3px; }
+.editbar strong { font-size: 18px; }
+.controls { display:flex; gap:8px; } .controls .action {border-color:#806e60;background:#fff8eb;}
+@media(max-width:650px){ .shots { gap:6px; } .shot { padding:4px 4px 10px; } .sequence { font-size:12px;min-height:16px;min-width:23px;top:7px;left:7px; } .shot strong { font-size:16px; } .shot small{font-size:12px;} .editbar { margin-top:18px; } }

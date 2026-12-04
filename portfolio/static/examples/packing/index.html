@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>周末行李清单 · 项目示例</title>
+  <link rel="stylesheet" href="../example.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="frame">
+    <header class="topbar"><a href="../../#project-packing">← 返回作品集</a><span>交互设计示例</span></header>
+    <main>
+      <header class="trip">
+        <div><p class="trip-label">两天一夜 · 周末出行</p><h1>行李清单</h1>
+          <p class="progress-text" id="progress-text" aria-live="polite"></p>
+          <progress max="6" value="2" aria-label="打包进度"></progress>
+        </div>
+        <svg class="suitcase" viewBox="0 0 300 185" aria-hidden="true">
+          <path d="M-8 153c50-30 71 41 115 15s35-60 72-40 67-55 135-34" fill="none" stroke="#d4e9bb" stroke-width="3" stroke-dasharray="5 10"/>
+          <g transform="rotate(8 165 89)" stroke="#233e34" stroke-width="5" stroke-linejoin="round">
+            <rect x="125" y="16" width="54" height="28" rx="10" fill="#e8f1b1"/><rect x="87" y="36" width="135" height="120" rx="20" fill="#edb75c"/>
+            <path d="M113 37v117m80-117v117" fill="none" stroke="#fff0bd" stroke-width="13"/>
+            <rect x="101" y="150" width="17" height="12" rx="5" fill="#273f34"/><rect x="191" y="150" width="17" height="12" rx="5" fill="#273f34"/>
+            <path d="m136 81 29-14 17 34-31 14z" fill="#fffbe0"/><circle cx="153" cy="86" r="7" fill="#df784a" stroke="none"/>
+          </g>
+        </svg>
+      </header>
+      <section class="checklist" aria-labelledby="list-title">
+        <div class="list-head"><h2 id="list-title">我的物品</h2><div class="tabs" aria-label="筛选物品"><button type="button" class="pill" data-filter="all" aria-pressed="true">全部</button><button type="button" class="pill" data-filter="todo" aria-pressed="false">待打包</button></div></div>
+        <ul id="items"></ul><p id="empty" hidden>行李都打包好了，出发吧。</p>
+      </section>
+    </main>
+  </div>
+  <script src="app.js" defer></script>
+</body></html>

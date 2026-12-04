@@ -1,0 +1,19 @@
+.trip { padding: 26px 36px; border-radius: 18px; background: #285548; color: #f5f7df; display: grid; grid-template-columns: 1fr 40%; align-items: center; overflow: hidden; isolation: isolate; position: relative; }
+.trip-label { font-size: 14px; margin: 0 0 8px; color: #d7e8c8; font-weight: 650; }
+.suitcase { width: 100%; max-height: 170px; }
+.progress-text { margin-top: 24px; color: #f1f6d6; font-size: 15px; font-weight: 650; }
+progress { width: min(260px, 100%); height: 8px; border: 0; border-radius: 10px; overflow: hidden; background: #567466; appearance: none; display: block; margin-top: 7px; }
+progress::-webkit-progress-bar { background: #567466; }
+progress::-webkit-progress-value { background: #dcf49f; }
+progress::-moz-progress-bar { background: #dcf49f; }
+.checklist { padding: 22px 0 0; }
+.list-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+#items { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
+#items li { min-width: 0; }
+#items label { display: flex; align-items: center; gap: 14px; border: 1px solid #d2d7ca; background: #fffefa; border-radius: 9px; padding: 15px 17px; cursor: pointer; min-height: 65px; word-break: break-word; font-size: 18px; font-weight: 650; }
+#items input { height: 21px; width: 21px; flex-shrink: 0; accent-color: #437557; }
+#items small { margin-left: auto; color: #506450; font-size: 12px; font-weight: 500; }
+#items label:has(:checked) { background: #e5eadf; }
+#items input:checked + span { text-decoration: line-through; color: #55705f; }
+#empty { border: 1px dashed #8d9b87; border-radius: 9px; text-align: center; padding: 24px; }
+@media(max-width:650px) { .trip{padding:22px;grid-template-columns:1fr 35%;} .suitcase { position:absolute;right:-10px;bottom:12px;width:39%; } .trip h1 { font-size:44px; } .progress-text { margin-top:22px; } #items{grid-template-columns:1fr;} #items label {padding:13px; min-height:54px;} h2{font-size:21px;} }

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>配色试验台 · 项目示例</title>
+<link rel="stylesheet" href="../example.css"><link rel="stylesheet" href="style.css"></head>
+<body><div class="frame">
+<header class="topbar"><a href="../../#project-palette">← 返回作品集</a><span>视觉设计示例</span></header>
+<main><header class="heading"><h1>配色试验台</h1><p>替一张散步海报挑一组颜色。</p></header>
+<div class="workspace"><section class="editor" aria-labelledby="choice-title"><h2 id="choice-title">选择配色</h2>
+<div class="tabs"><button type="button" class="pill" aria-pressed="true" data-palette="sunset">落日</button><button type="button" class="pill" aria-pressed="false" data-palette="bay">海湾</button><button type="button" class="pill" aria-pressed="false" data-palette="garden">花园</button></div>
+<dl class="swatches"><div><dt><i></i>底色</dt><dd></dd></div><div><dt><i></i>文字色</dt><dd></dd></div><div><dt><i></i>强调色</dt><dd></dd></div></dl>
+<button class="action" type="button" id="swap" aria-pressed="false">交换底色与强调色</button></section>
+<section class="poster" aria-label="海报配色预览"><div class="poster-caption"><strong>周末散步</strong><span>沿河步道 ／ 傍晚场</span></div>
+<svg viewBox="0 0 360 195" aria-hidden="true" preserveAspectRatio="xMidYMax slice"><circle cx="250" cy="75" r="65" fill="var(--accent)"/>
+<path d="M0 136q62-63 121-28t119 15q55-18 120-4v76H0z" fill="var(--text)"/>
+<path d="M0 163q47-34 105-13t114 5q64-32 141-6M0 184q47-34 105-13t114 5q64-32 141-6" stroke="var(--base)" stroke-width="3" fill="none" />
+</svg></section></div></main></div><script defer src="app.js"></script></body></html>

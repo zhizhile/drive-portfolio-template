@@ -1,0 +1,16 @@
+* text=auto
+*.js text eol=lf
+*.json text eol=lf
+*.mjs text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+*.glb binary
+*.ktx binary
+*.ktx2 binary
+*.mp4 binary
+*.mp3 binary
+*.jpg binary
+*.png binary
+*.webp binary
+*.wasm binary
+*.ico binary

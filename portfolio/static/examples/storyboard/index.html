@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>分镜手帐 · 项目示例</title><link rel="stylesheet" href="../example.css"><link rel="stylesheet" href="style.css"></head>
+<body><div class="frame">
+  <header class="topbar"><a href="../../#project-storyboard">← 返回作品集</a><span>创作流程示例</span></header>
+  <main>
+    <header class="heading"><p class="slate">短片练习 ／ 一杯热水</p><h1>分镜手帐</h1><p>选中一张镜头卡，把它挪到故事开始的地方。</p></header>
+    <section aria-label="分镜排序"><ol class="shots">
+      <li><button type="button" class="shot" aria-pressed="false">
+        <span class="sequence"></span>
+        <svg viewBox="0 0 240 160" aria-hidden="true"><rect width="240" height="160" fill="#E4D2B8"/><path d="M0 107h240v53H0z" fill="#C88D74"/><g fill="#F9E9CD" stroke="#433746" stroke-width="5" stroke-linejoin="round"><path d="M162 68h14q20 0 14 17t-31 15"/><path d="M83 62h81l-6 42q-4 17-20 17h-32q-14 0-18-17z"/><ellipse cx="124" cy="62" rx="40" ry="8"/></g><path d="m0 36 56 21 39 5 0 12-25 3 19 9-5 11-28-9-21-16L0 64" fill="#EDA76C" stroke="#433746" stroke-width="4"/></svg>
+        <strong>取杯子</strong><small>中景 · 2 秒</small>
+      </button></li>
+      <li><button type="button" class="shot" aria-pressed="true">
+        <span class="sequence"></span>
+        <svg viewBox="0 0 240 160" aria-hidden="true"><rect width="240" height="160" fill="#F2CCA3"/><path d="M0 135h240v25H0z" fill="#D8AC84"/><g stroke="#433746" stroke-width="4" stroke-linejoin="round"><path d="m240 6-56-19-30 22-7 27-22 12 9 8 23-6q32 27 65 8l23-16" fill="#8BAA9B"/><path d="M122 57q-12 15-13 38" fill="none" stroke="#408983" stroke-width="6"/><path d="M139 101h12q16 1 10 16t-23 8" fill="none"/><path d="M69 96h72l-5 32q-3 13-15 13H91q-13 0-16-13z" fill="#F8EAD5"/><ellipse cx="105" cy="96" rx="36" ry="6" fill="#D9B79A"/></g></svg>
+        <strong>倒热水</strong><small>特写 · 3 秒</small>
+      </button></li>
+      <li><button type="button" class="shot" aria-pressed="false">
+        <span class="sequence"></span>
+        <svg viewBox="0 0 240 160" aria-hidden="true"><rect width="240" height="160" fill="#BDD2C8"/><path d="m0 133 240-7v34H0z" fill="#92ADA6"/><g stroke="#433746" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M96 41q-8-8 1-15m14 14q11-11 3-17" fill="none"/><path d="M125 67h13q18 0 12 15t-28 12" fill="none"/><path d="M62 63h66l-5 35q-3 13-18 13H84q-15 0-18-13z" fill="#F7EBD4"/><ellipse cx="95" cy="63" rx="33" ry="6" fill="#BD957C"/><path d="m240 58-52 9-31 7-20 12 6 8 17-7-18 17 7 7 27-16 25-6 39-3" fill="#EBAF83"/></g></svg>
+        <strong>端起杯</strong><small>近景 · 2 秒</small>
+      </button></li>
+    </ol>
+    <div class="editbar"><div><span>当前镜头</span><strong id="selected" aria-live="polite"></strong></div><div class="controls"><button class="action" id="prev" type="button">← 前移</button><button class="action" id="next" type="button">后移 →</button></div></div>
+    </section>
+  </main>
+</div><script defer src="app.js"></script></body></html>
